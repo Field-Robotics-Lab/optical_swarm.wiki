@@ -15,3 +15,11 @@ Use [vcstool](http://wiki.ros.org/vcstool) to clone the source dependencies:
 ```
 vcs import --skip-existing optical_swarm/repos/repos.txt
 ```
+
+Build and source
+```
+cd ~/sandwich_ws
+catkin_make
+source devel/setup.bash 
+```
+
