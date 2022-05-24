@@ -17,9 +17,10 @@ vcs import --skip-existing optical_swarm/repos/repos.txt
 ```
 
 Build and source
+Note: the apriltag repo is not a catkin_package, so the catkin_make_isolated command is used. 
 ```
 cd ~/sandwich_ws
-catkin_make
-source devel/setup.bash 
+catkin_make_isolated
+source devel_isolated/setup.bash 
 ```
 
