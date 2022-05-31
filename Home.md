@@ -20,4 +20,4 @@ AprilTags are attached to a cube that moves between fixed waypoints (using the r
 * incorporate [image_proc](http://wiki.ros.org/image_proc) node to convert \image_raw topics to \image_rect
 * incorporate [apriltag_ros](https://github.com/AprilRobotics/apriltag_ros) wrapper to recognize apriltags in \image_rect and output pose information
 
-[Image Processing](image_proc)
+[Image Processing and AprilTag Recognition](image_proc)
