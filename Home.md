@@ -5,3 +5,13 @@ This project serves to explore the possibility of using fiducial markers (AprilT
 
 
 [workspace_setup](workspace_setup)
+
+Current status:
+
+AprilTags are attached to a cube that moves between fixed waypoints (using the rabbit.py node)
+
+```
+roslaunch optical_swarm sandwich.launch
+```
+![sandwich_launch](https://user-images.githubusercontent.com/91569874/171293376-4df20098-cd4b-46a1-8b58-5e6481543456.png)
+
