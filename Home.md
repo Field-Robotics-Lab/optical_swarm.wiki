@@ -17,5 +17,5 @@ roslaunch optical_swarm sandwich.launch
 AprilTags are attached to a cube that moves between fixed waypoints (using the rabbit.py node)
 
 # Next Steps
--incorporate image_proc node to convert \image_raw topics to \image_rect
--incorporate apriltag_ros wrapper to recognize apriltags in \image_rect and output pose information
+* incorporate image_proc node to convert \image_raw topics to \image_rect
+* incorporate apriltag_ros wrapper to recognize apriltags in \image_rect and output pose information
