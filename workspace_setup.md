@@ -1,5 +1,3 @@
-# Workspace Setup
-
 Make workspace
 ```
 mkdir -p sandwich_ws/src
