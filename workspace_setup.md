@@ -23,7 +23,7 @@ Once the dependencies are imported, checkout the main optical_swarm branch (dele
 ```
 cd ~/sandwich_ws/src/optical_swarm
 git checkout main
-``
+```
 Build and source
 
 Note: the apriltag repo is not a catkin_package, so the catkin_make_isolated command is used. 
