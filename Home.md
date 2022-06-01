@@ -21,3 +21,5 @@ AprilTags are attached to a cube that moves between fixed waypoints (using the r
 * incorporate [apriltag_ros](https://github.com/AprilRobotics/apriltag_ros) wrapper to recognize apriltags in \image_rect and output pose information
 
 [Image Processing and AprilTag Recognition](image_proc)
+
+* Consolidate image_proc and AprilTag detection nodes into sandwich.launch file
