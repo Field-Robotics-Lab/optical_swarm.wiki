@@ -1,3 +1,9 @@
+## Docker Option
+
+If you use the [dockwater](https://github.com/Field-Robotics-Lab/dockwater) project to generate a docker development image, use the `oswarm-dev` branch which extends `main` with specific dependencies for this project.
+
+## Setup Workspace
+
 Make workspace
 ```
 mkdir -p sandwich_ws/src
@@ -24,7 +30,7 @@ Once the dependencies are imported, checkout the main optical_swarm branch (dele
 cd ~/sandwich_ws/src/optical_swarm
 git checkout main
 ```
-Build and source
+## Build and Source
 
 Note: the apriltag repo is not a catkin_package, so the catkin_make_isolated command is used. 
 ```
