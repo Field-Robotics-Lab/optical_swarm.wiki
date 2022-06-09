@@ -18,4 +18,4 @@ In a new terminal window:
 ```
 rostopic echo tag_detections
 ```
-In matlab, run april_tracking.m
+In matlab, run **april_tracking.m**. The boat on the right, sandwich_0, should begin to move forward when the aprilcube comes into view. I need to investigate the orientation further, as the boat does not turn towards the target as intended.
