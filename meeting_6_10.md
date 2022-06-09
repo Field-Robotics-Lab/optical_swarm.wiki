@@ -1,8 +1,11 @@
 Workspace setup for meeting 10 Jun
 
  
-After workspace setup is complete:
+
 ```
+cd ~/sandwich_ws/src/optical_swarm
+git pull origin main
+source ~/sandwich_ws/devel_isolated/setup.bash
 roslaunch optical_swarm sandwich.launch
 ```
 In a new terminal window:
