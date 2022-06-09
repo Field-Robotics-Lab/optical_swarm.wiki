@@ -1,6 +1,6 @@
 Workspace setup for meeting 10 Jun
 
-# Launch 
+ 
 After workspace setup is complete:
 ```
 roslaunch optical_swarm sandwich.launch
