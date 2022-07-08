@@ -22,7 +22,7 @@ If there are tags in the frame, **detections[]** will contain pose information:
 
 ![yes_tags](https://user-images.githubusercontent.com/91569874/171298406-c8c86139-7d2c-4619-9759-c5a962f4ed47.png)
 
-Tag detections can be visualized by selecting **/tag_detections_image** in the **rqt_image_view** gui. In the image below, both tag **#1** and **#4** are being detected:
+Tag detections can be visualized by selecting **/robot0/sandwich_0/sensors/cameras/front_right_camera/tag_detections_image** in the **rqt_image_view** gui. In the image below, both tag **#1** and **#4** are being detected:
 
 ![detect](https://user-images.githubusercontent.com/91569874/171298613-3aeb7c94-31cf-4865-86b0-40c866d5befa.png)
 
