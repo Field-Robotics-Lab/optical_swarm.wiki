@@ -14,6 +14,9 @@ roslaunch optical_swarm sandwich.launch
 ```
 ![sandwich_launch](https://user-images.githubusercontent.com/91569874/171293376-4df20098-cd4b-46a1-8b58-5e6481543456.png)
 
+https://user-images.githubusercontent.com/91569874/178071367-b80014f9-0b4c-4e1a-984a-3bab58a71561.mp4
+
+
 AprilTags are attached to a cube that moves between fixed waypoints (using the rabbit.py node)
 
 # Next Steps
