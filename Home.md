@@ -19,10 +19,14 @@ roslaunch optical_swarm sandwich.launch
 
 AprilTags are attached to a cube that moves between fixed waypoints (using the rabbit.py node)
 
-# Next Steps
+# Done
 * incorporate [image_proc](http://wiki.ros.org/image_proc) node to convert \image_raw topics to \image_rect
 * incorporate [apriltag_ros](https://github.com/AprilRobotics/apriltag_ros) wrapper to recognize apriltags in \image_rect and output pose information
 
 [Image Processing and AprilTag Recognition](image_proc)
 
 * Consolidate image_proc and AprilTag detection nodes into sandwich.launch file
+* AprilCube target tracking using test.m / aprilTag_thrustcmd.m
+
+# Next Steps
+* Fix and utilize usv_diff_drive node to allow for closed-loop control (cmd_vel publication)
