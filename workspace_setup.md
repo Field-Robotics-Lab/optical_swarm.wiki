@@ -1,6 +1,12 @@
 ## Docker Option
 
-If you use the [dockwater](https://github.com/Field-Robotics-Lab/dockwater) project to generate a docker development image, use the `oswarm-dev` branch which extends `main` with specific dependencies for this project.
+If you use the [dockwater](https://github.com/Field-Robotics-Lab/dockwater) project to generate a docker development image, use the `ooswarm-dev` branch which extends `main` with specific dependencies for this project.
+
+```
+./build.bash oswarm
+./run.bash dockwater:oswarm
+```
+
 
 ## Setup Workspace
 
